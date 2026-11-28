@@ -12,7 +12,7 @@ Tech & electronics tinkerer from France. I enjoy building practical desktop tool
 
 | Project | What It Does | Release |
 | :--- | :--- | :---: |
-| <img src="https://raw.githubusercontent.com/Jessy-JNKZ/keychron-m3-battery/main/Keychron-M3-Battery.png" width="28" align="absmiddle"> **[Keychron Battery Monitor JJ](https://github.com/Jessy-JNKZ/keychron-m3-battery)** | Windows tray monitor for Keychron M3 mice with live battery tracking, cycle history graphs, and EN/FR support. | [Download](https://github.com/Jessy-JNKZ/keychron-m3-battery/releases/latest) |
+| <img src="https://raw.githubusercontent.com/Jessy-JNKZ/keychron-m3-battery/main/Keychron-M3-Battery.png" width="28" align="absmiddle"> **[Keychron Battery Monitor](https://github.com/Jessy-JNKZ/keychron-m3-battery)** | Windows tray monitor for Keychron M3 mice with live battery tracking, cycle history graphs, and EN/FR support. | [Download](https://github.com/Jessy-JNKZ/keychron-m3-battery/releases/latest) |
 | <img src="https://raw.githubusercontent.com/Jessy-JNKZ/steam-auto-grid/main/icon.png" width="28" align="absmiddle"> **[Steam-Auto-Grid](https://github.com/Jessy-JNKZ/steam-auto-grid)** | Dark-themed Windows tool to add non-Steam games and inject Cover, Hero, Logo, and Header artwork in one click. | [Download](https://github.com/Jessy-JNKZ/steam-auto-grid/releases/latest) |
 
 ---
