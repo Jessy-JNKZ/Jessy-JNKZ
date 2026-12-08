@@ -23,7 +23,7 @@ Tech & electronics tinkerer from France. I enjoy building practical desktop tool
 | :---: | :---: |
 | <a href="https://daryziel.itch.io/crimson-dominion"><img src="https://github.com/user-attachments/assets/8c9cfea0-6c96-4359-a236-97e111add957" width="240" alt="Crimson Dominion"></a> | <a href="https://daryziel.itch.io/astreon"><img src="https://github.com/user-attachments/assets/f46aeba4-cd79-448a-8454-8385757c6383" width="275" alt="ASTREON"></a> |
 | *Vampiric Strategy Game* | *Tactical Match-3 RPG • Dark Fantasy • Rune Combos* |
-| [itch.io](https://daryziel.itch.io/crimson-dominion) | [itch.io](https://daryziel.itch.io/astreon) · [Website](https://astreon.freedev.app/) |
+| [itch.io](https://daryziel.itch.io/crimson-dominion) · [GitHub](https://github.com/Jessy-JNKZ/Crimson-Dominion) | [itch.io](https://daryziel.itch.io/astreon) · [Website](https://astreon.freedev.app/) |
 
 ---
 
