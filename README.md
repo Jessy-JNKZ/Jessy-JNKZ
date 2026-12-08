@@ -19,7 +19,7 @@
 <table>
   <tr>
     <td align="center" width="50%" valign="top">
-      <a href="https://github.com/Jessy-JNKZ/Crimson-Dominion"><img src="https://raw.githubusercontent.com/Jessy-JNKZ/Crimson-Dominion/main/marketing/itch_page/img/logo.png" width="100" alt="Crimson Dominion logo"></a>
+      <a href="https://github.com/Jessy-JNKZ/Crimson-Dominion"><img src="https://raw.githubusercontent.com/Jessy-JNKZ/Crimson-Dominion/main/marketing/itch_page/img/logo.png" height="100" alt="Crimson Dominion logo"></a>
       <h3>Crimson Dominion</h3>
       <sub>Isometric vampire empire-builder: raise a Throne, raid a procedural world map, command battles shaped by weather and day/night. Final 1.0, open source.</sub>
       <br><br>
@@ -31,7 +31,7 @@
       <a href="https://daryziel.itch.io/crimson-dominion">🎮 itch.io</a>
     </td>
     <td align="center" width="50%" valign="top">
-      <a href="https://github.com/Jessy-JNKZ/ASTREON"><img src="https://raw.githubusercontent.com/Jessy-JNKZ/ASTREON/main/game/img/logoen.webp" width="180" alt="ASTREON logo"></a>
+      <a href="https://github.com/Jessy-JNKZ/ASTREON"><img src="https://raw.githubusercontent.com/Jessy-JNKZ/ASTREON/main/game/img/logoen.webp" height="100" alt="ASTREON logo"></a>
       <h3>ASTREON</h3>
       <sub>Dark fantasy tactical match-3 RPG played in the browser: six heroes, rune combos, fallen guardians to defeat, cloud saves.</sub>
       <br><br>
@@ -52,7 +52,7 @@
 <table>
   <tr>
     <td align="center" width="50%" valign="top">
-      <a href="https://github.com/Jessy-JNKZ/keychron-m3-battery"><img src="https://raw.githubusercontent.com/Jessy-JNKZ/keychron-m3-battery/main/images/Keychron-M3-Battery.png" width="100" alt="Keychron M3 Battery Monitor logo"></a>
+      <a href="https://github.com/Jessy-JNKZ/keychron-m3-battery"><img src="https://raw.githubusercontent.com/Jessy-JNKZ/keychron-m3-battery/main/images/Keychron-M3-Battery.png" height="100" alt="Keychron M3 Battery Monitor logo"></a>
       <h3>Keychron M3 Battery Monitor</h3>
       <sub>Windows tray monitor for the Keychron M3 mouse: live battery tracking, discharge history graphs, self-updater, EN/FR.</sub>
       <br><br>
@@ -63,7 +63,7 @@
       <a href="https://github.com/Jessy-JNKZ/keychron-m3-battery/releases/latest">📥 Download</a>
     </td>
     <td align="center" width="50%" valign="top">
-      <a href="https://github.com/Jessy-JNKZ/steam-auto-grid"><img src="https://raw.githubusercontent.com/Jessy-JNKZ/steam-auto-grid/main/images/icon.png" width="100" alt="Steam Auto-Grid logo"></a>
+      <a href="https://github.com/Jessy-JNKZ/steam-auto-grid"><img src="https://raw.githubusercontent.com/Jessy-JNKZ/steam-auto-grid/main/images/icon.png" height="100" alt="Steam Auto-Grid logo"></a>
       <h3>Steam Auto-Grid</h3>
       <sub>Dark-themed Windows tool to add non-Steam games to your library and inject their Cover, Hero, Logo and Header artwork in one click.</sub>
       <br><br>

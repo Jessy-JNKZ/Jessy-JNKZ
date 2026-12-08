@@ -19,7 +19,7 @@
 <table>
   <tr>
     <td align="center" width="50%" valign="top">
-      <a href="https://github.com/Jessy-JNKZ/Crimson-Dominion"><img src="https://raw.githubusercontent.com/Jessy-JNKZ/Crimson-Dominion/main/marketing/itch_page/img/logo.png" width="100" alt="Logo de Crimson Dominion"></a>
+      <a href="https://github.com/Jessy-JNKZ/Crimson-Dominion"><img src="https://raw.githubusercontent.com/Jessy-JNKZ/Crimson-Dominion/main/marketing/itch_page/img/logo.png" height="100" alt="Logo de Crimson Dominion"></a>
       <h3>Crimson Dominion</h3>
       <sub>Empire-builder isométrique vampirique : levez un Trône, pillez une carte générée, commandez des batailles influencées par la météo et le cycle jour/nuit. Version 1.0 finale, open source.</sub>
       <br><br>
@@ -31,7 +31,7 @@
       <a href="https://daryziel.itch.io/crimson-dominion">🎮 itch.io</a>
     </td>
     <td align="center" width="50%" valign="top">
-      <a href="https://github.com/Jessy-JNKZ/ASTREON"><img src="https://raw.githubusercontent.com/Jessy-JNKZ/ASTREON/main/game/img/logofr.webp" width="180" alt="Logo d'ASTREON"></a>
+      <a href="https://github.com/Jessy-JNKZ/ASTREON"><img src="https://raw.githubusercontent.com/Jessy-JNKZ/ASTREON/main/game/img/logofr.webp" height="100" alt="Logo d'ASTREON"></a>
       <h3>ASTREON</h3>
       <sub>Puzzle RPG tactique dark fantasy en match-3, jouable dans le navigateur : six héros, combos de runes, gardiens déchus à vaincre, sauvegardes en ligne.</sub>
       <br><br>
@@ -52,7 +52,7 @@
 <table>
   <tr>
     <td align="center" width="50%" valign="top">
-      <a href="https://github.com/Jessy-JNKZ/keychron-m3-battery"><img src="https://raw.githubusercontent.com/Jessy-JNKZ/keychron-m3-battery/main/images/Keychron-M3-Battery.png" width="100" alt="Logo de Keychron M3 Battery Monitor"></a>
+      <a href="https://github.com/Jessy-JNKZ/keychron-m3-battery"><img src="https://raw.githubusercontent.com/Jessy-JNKZ/keychron-m3-battery/main/images/Keychron-M3-Battery.png" height="100" alt="Logo de Keychron M3 Battery Monitor"></a>
       <h3>Keychron M3 Battery Monitor</h3>
       <sub>Moniteur de batterie dans la zone de notification Windows pour la souris Keychron M3 : suivi en direct, graphiques d'historique de décharge, mise à jour automatique, FR/EN.</sub>
       <br><br>
@@ -63,7 +63,7 @@
       <a href="https://github.com/Jessy-JNKZ/keychron-m3-battery/releases/latest">📥 Télécharger</a>
     </td>
     <td align="center" width="50%" valign="top">
-      <a href="https://github.com/Jessy-JNKZ/steam-auto-grid"><img src="https://raw.githubusercontent.com/Jessy-JNKZ/steam-auto-grid/main/images/icon.png" width="100" alt="Logo de Steam Auto-Grid"></a>
+      <a href="https://github.com/Jessy-JNKZ/steam-auto-grid"><img src="https://raw.githubusercontent.com/Jessy-JNKZ/steam-auto-grid/main/images/icon.png" height="100" alt="Logo de Steam Auto-Grid"></a>
       <h3>Steam Auto-Grid</h3>
       <sub>Outil Windows au thème sombre pour ajouter vos jeux non-Steam à votre bibliothèque et injecter leurs jaquettes Cover, Hero, Logo et Header en un clic.</sub>
       <br><br>
