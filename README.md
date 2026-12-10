@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/Jessy-JNKZ/Jessy-JNKZ/main/avatar.png" alt="Daryziel (Jessy)" width="130" />
 
-# Hey there, I'm Daryziel (Jessy) 👋
+# Hey there, I'm Jessy 👋
 
 **Tech & electronics tinkerer from France. I build practical desktop tools, craft indie games, and design custom hardware from scratch.**
 
