@@ -49,6 +49,26 @@
 
 ---
 
+## 🥽 Mods VR
+
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <a href="https://github.com/Jessy-JNKZ/Dark-Messiah-VR"><img src="https://raw.githubusercontent.com/Jessy-JNKZ/Dark-Messiah-VR/main/images/logo.png" height="100" alt="Dark Messiah VR logo"></a>
+      <h3>Dark Messiah VR</h3>
+      <sub>Mod VR complet pour Dark Messiah of Might &amp; Magic : suivi 6DoF de la tête et des mains, corps à corps physique, tir à l'arc et sorts via OpenXR. En cours de développement.</sub>
+      <br><br>
+      <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&labelColor=11151C&logo=cplusplus&logoColor=white" alt="C++">
+      <img src="https://img.shields.io/badge/OpenXR-1.0-00FF38?style=for-the-badge&labelColor=11151C" alt="OpenXR">
+      <img src="https://img.shields.io/badge/Progression-60%25-C8102E?style=for-the-badge&labelColor=11151C" alt="Progression">
+      <br><br>
+      <a href="https://github.com/Jessy-JNKZ/Dark-Messiah-VR">GitHub</a>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 🛠️ Outils open source
 
 <table>
@@ -85,6 +105,7 @@
 <div align="center">
 
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&labelColor=11151C&logo=godotengine&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&labelColor=11151C&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-FF9800?style=for-the-badge&labelColor=11151C&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&labelColor=11151C&logo=javascript&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&labelColor=11151C&logo=php&logoColor=white)
@@ -99,7 +120,7 @@
 
 ## 🔧 Autres passions et DIY
 
-- **VR et développement de jeux :** prototypes d'expériences VR sous Godot, modding de jeux et outils sur mesure.
+- **VR et développement de jeux :** prototypes d'expériences VR sous Godot, modding VR de jeux (OpenXR) et outils sur mesure.
 - **Électronique DIY :** électronique sur mesure, conception et fabrication de claviers mécaniques gaming.
 
 ---
