@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/Jessy-JNKZ/Jessy-JNKZ/main/avatar.png" alt="Daryziel (Jessy)" width="130" />
 
-# Salut, moi c'est Daryziel (Jessy) 👋
+# Salut, moi c'est Jessy 👋
 
 **Bricoleur tech et électronique en France. Je crée des outils pratiques pour Windows, des jeux indépendants et du matériel sur mesure, de A à Z.**
 
