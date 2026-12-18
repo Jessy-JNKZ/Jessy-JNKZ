@@ -51,6 +51,7 @@
 
 ## 🥽 VR Mods
 
+<div align="center">
 <table>
   <tr>
     <td align="center" valign="top">
@@ -66,11 +67,13 @@
     </td>
   </tr>
 </table>
+</div>
 
 ---
 
 ## 📱 Android Apps
 
+<div align="center">
 <table>
   <tr>
     <td align="center" valign="top">
@@ -86,6 +89,7 @@
     </td>
   </tr>
 </table>
+</div>
 
 ---
 
