@@ -60,7 +60,7 @@
       <br><br>
       <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&labelColor=11151C&logo=cplusplus&logoColor=white" alt="C++">
       <img src="https://img.shields.io/badge/OpenXR-1.0-00FF38?style=for-the-badge&labelColor=11151C" alt="OpenXR">
-      <img src="https://img.shields.io/badge/Progress-60%25-C8102E?style=for-the-badge&labelColor=11151C" alt="Progress">
+      <img src="https://img.shields.io/badge/Progress-90%25-C8102E?style=for-the-badge&labelColor=11151C" alt="Progress">
       <br><br>
       <a href="https://github.com/Jessy-JNKZ/Dark-Messiah-VR">GitHub</a>
     </td>
