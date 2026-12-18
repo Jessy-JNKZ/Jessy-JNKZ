@@ -69,6 +69,26 @@
 
 ---
 
+## 📱 Applications Android
+
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <a href="https://github.com/Jessy-JNKZ/MoraWidget"><img src="https://raw.githubusercontent.com/Jessy-JNKZ/MoraWidget/main/app/src/main/ic_launcher-playstore.png" height="100" alt="Icône de Mora Widget"></a>
+      <h3>Mora Widget</h3>
+      <sub>Widget d'écran d'accueil Android et application compagnon pour Mora, une assistante virtuelle propulsée par l'API Gemini : bulles de tchat, trois modes d'affichage et saisie rapide.</sub>
+      <br><br>
+      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&labelColor=11151C&logo=kotlin&logoColor=white" alt="Kotlin">
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&labelColor=11151C&logo=android&logoColor=white" alt="Android">
+      <br><br>
+      <a href="https://github.com/Jessy-JNKZ/MoraWidget">GitHub</a> •
+      <a href="https://github.com/Jessy-JNKZ/MoraWidget/releases/latest">📥 Télécharger</a>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 🛠️ Outils open source
 
 <table>
@@ -112,6 +132,8 @@
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&labelColor=11151C&logo=wordpress&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&labelColor=11151C&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&labelColor=11151C&logo=css&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&labelColor=11151C&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&labelColor=11151C&logo=android&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-29B6F6?style=for-the-badge&labelColor=11151C&logo=windows&logoColor=white)
 
 </div>
